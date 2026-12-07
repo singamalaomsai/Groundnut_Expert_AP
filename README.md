@@ -80,7 +80,7 @@ pip install -r requirements.txt
 ### 3. Configure your Gemini API Key
 Create a `.streamlit/secrets.toml` file in the root directory and add your Google AI Studio API key:
 ```toml
-GEMINI_API_KEY = "your_gemini_api_key_here"
+GEMINI_API_KEY = "*****************"
 ```
 
 ### 4. Launch the application
