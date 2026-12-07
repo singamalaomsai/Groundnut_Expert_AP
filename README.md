@@ -97,7 +97,6 @@ This application is continuously deployed on **Streamlit Community Cloud** from 
 
 ## 👨‍💻 Author
 
-**Singamala OmSai**  
+**Singamala Om Sai**  
 B.Sc. (Hons.) Agriculture | AI & Data Science Enthusiast  
 * GitHub: [@singamalaomsai](https://github.com/singamalaomsai)
-*
